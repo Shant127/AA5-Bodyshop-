@@ -21,14 +21,17 @@ function Fresh() {
         </header > {/* End Header */}
         {/* ======= Hero Section ======= */}
         <section id="hero" className="d-flex align-items-center justify-content-center">
-            <div className="container" data-aos="fade-up">
-                <div className="row justify-content-center" data-aos="fade-up" data-aos-delay={150}>
-                    <div className="col-xl-6 col-lg-8">
-                        <h1>Let us Bring your Vision to Life<span>!</span></h1>
-                    </div>
-                </div>
+    <div data-tf-live="01K5S20E0B2EG0EXKZPNCQ7YJ5"></div>
+    <script src="//embed.typeform.com/next/embed.js"></script>
+    
+    <div className="container" data-aos="fade-up">
+        <div className="row justify-content-center" data-aos="fade-up" data-aos-delay={150}>
+            <div className="col-xl-6 col-lg-8">
+                <h1>Let us Bring your Vision to Life<span>!</span></h1>
             </div>
-        </section> {/* End Hero */}
+        </div>
+    </div>
+</section>
         <main id="main">
             {/* ======= About Section ======= */}
             <section id="about" className="about">
@@ -433,5 +436,6 @@ function Fresh() {
 
     )
 }
+
 
 export default Fresh;
